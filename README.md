@@ -5,14 +5,10 @@ Currently on a journey to crack top-tier tech companies and build powerful AI so
 
 ---
 
-## 🚀 Learning Goals (Aug 2025 – Jan 2026)
+## 🚀 Skills
 - ✅ Python, Git, Data Structures
 - ✅ Machine Learning & Deep Learning
-- ✅ GenAI Projects using GPT, LangChain
-- ✅ Build 5+ Deployed Projects
-- ✅ Crack top AI/ML job roles 💼
 
----
 
 ## 🛠️ Tech Stack
 `Python` | `NumPy` | `Pandas` | `Scikit-learn` | `TensorFlow` | `PyTorch`  
